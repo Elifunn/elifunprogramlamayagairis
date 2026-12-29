@@ -6,23 +6,21 @@
   <title>Bir Varmış Bir Yokmuş | Türk Masalları</title>
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
-  <header>
-    <div class="ust-yazi">TÜRK MASALLARI DERLEMESİ</div>
-    <h1>Bir varmış,<br><span>bir yokmuş.</span></h1>
-    <p>Sözcüklerle kurulan dünyalara küçük bir yolculuk.<br>Türk masal geleneğinden sekiz hikâye.</p>
-    <hr class="cizgi">
-  </header>
-  <main>
-    <h2>Masal seçkisi</h2>
-    <p class="aciklama">Bir masal seçerek okuma alanını açabilirsiniz.</p>
-    <p class="taslak">Bu seçkide kaynaklara dayalı, kısaltılmış masal anlatımları yer alır. Tam kaynak metinleri için her masalın altındaki bağlantıyı kullanabilirsiniz.</p>
-    <label for="arama">Masal adına göre ara</label>
-    <input id="arama" type="search" placeholder="Örneğin: Keloğlan" autocomplete="off">
-    <p id="sonuc" role="status">8 masal gösteriliyor.</p>
+<body id="bas">
+<nav><a class="logo" href="#bas"><svg width="33" height="32" viewBox="0 0 36 32" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M18 13Q11 8 2 9V26Q11 25 18 30Q25 25 34 26V9Q25 8 18 13V30M6 14L13 16M6 19L13 21M30 14L23 16M30 19L23 21"/><path fill="currentColor" d="M18 1L19 5L22 6L19 7L18 10L17 7L14 6L17 5Z"/></svg>Masal Kitaplığı</a>
+<a href="#secki">Masallar</a><a href="#analiz">Masal analizi</a></nav>
+<header><div class="manzara"></div><div class="giris">
+<div class="etiket">✦ &nbsp; TÜRK MASALLARI DERLEMESİ</div>
+<h1>Bir varmış,<br><em>bir yokmuş.</em></h1>
+<p>Sözcüklerle kurulan dünyalara küçük bir yolculuk.<br>Türk masal geleneğinden sekiz hikâye.</p>
+<button id="rastgele"><span aria-hidden="true">✧</span> Rastgele masal oku</button></div></header>
+<main>
+<section id="secki"><div class="satir"><h2>Masal seçkisi</h2>
+<label><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10" cy="10" r="7"/><path d="M15 15L22 22"/></svg><input id="arama" type="search" aria-label="Masal adına göre ara" placeholder="Masal ara…" autocomplete="off"></label></div>
+<p id="sonuc" role="status">8 masal gösteriliyor.</p>
     <section class="masallar" aria-label="Masal listesi">
       <article class="kart">
-        <span class="numara">01</span>
+        <img alt="" src="m0.svg"><span class="numara">01</span>
         <h3>Keloğlan ve Altın Bülbül</h3>
         <p>Altın bir bülbülün peşinde, uzak bir yolculuk.</p>
         <button type="button" class="oku" aria-controls="okuma">Masalı oku</button>
@@ -35,7 +33,7 @@
         </div>
       </article>
       <article class="kart">
-        <span class="numara">02</span>
+        <img alt="" src="m1.svg"><span class="numara">02</span>
         <h3>Ali Cengiz Oyunu</h3>
         <p>Biçim değiştirme sanatını öğrenen bir gencin mücadelesi.</p>
         <button type="button" class="oku" aria-controls="okuma">Masalı oku</button>
@@ -48,7 +46,7 @@
         </div>
       </article>
       <article class="kart">
-        <span class="numara">03</span>
+        <img alt="" src="m2.svg"><span class="numara">03</span>
         <h3>Nardaniye Hanım</h3>
         <p>Kıskançlık yüzünden evinden uzaklaştırılan bir genç kız.</p>
         <button type="button" class="oku" aria-controls="okuma">Masalı oku</button>
@@ -61,7 +59,7 @@
         </div>
       </article>
       <article class="kart">
-        <span class="numara">04</span>
+        <img alt="" src="m3.svg"><span class="numara">04</span>
         <h3>Tuz Kadar Sevgi</h3>
         <p>Değeri ancak yokluğunda anlaşılan bir sevgi.</p>
         <button type="button" class="oku" aria-controls="okuma">Masalı oku</button>
@@ -74,7 +72,7 @@
         </div>
       </article>
       <article class="kart">
-        <span class="numara">05</span>
+        <img alt="" src="m4.svg"><span class="numara">05</span>
         <h3>Üç Turunçlar</h3>
         <p>Üç meyvenin içinde saklı, büyülü bir arayış.</p>
         <button type="button" class="oku" aria-controls="okuma">Masalı oku</button>
@@ -87,7 +85,7 @@
         </div>
       </article>
       <article class="kart">
-        <span class="numara">06</span>
+        <img alt="" src="m5.svg"><span class="numara">06</span>
         <h3>Kırkıncı Oda</h3>
         <p>Yasak bir kapı ve hatasını düzeltmeye çalışan bir kahraman.</p>
         <button type="button" class="oku" aria-controls="okuma">Masalı oku</button>
@@ -100,7 +98,7 @@
         </div>
       </article>
       <article class="kart">
-        <span class="numara">07</span>
+        <img alt="" src="m6.svg"><span class="numara">07</span>
         <h3>Korkak Adam ve Devler</h3>
         <p>Korkusunu gizleyerek devleri şaşırtan bir adam.</p>
         <button type="button" class="oku" aria-controls="okuma">Masalı oku</button>
@@ -113,7 +111,7 @@
         </div>
       </article>
       <article class="kart">
-        <span class="numara">08</span>
+        <img alt="" src="m7.svg"><span class="numara">08</span>
         <h3>Değirmenci ile Tilki</h3>
         <p>Yardım, yükseliş ve unutulan bir iyilik.</p>
         <button type="button" class="oku" aria-controls="okuma">Masalı oku</button>
@@ -126,14 +124,28 @@
         </div>
       </article>
     </section>
-    <section id="okuma" aria-labelledby="masal-baslik" hidden>
-      <h2 id="masal-baslik" tabindex="-1"></h2>
-      <p class="anlatim">KISALTILMIŞ ANLATIM</p>
-      <button id="renk-degistir" type="button" aria-pressed="false">Okuma rengini değiştir</button>
-      <div id="masal-metin"></div>
-      <button id="kapat" type="button">Listeye dön</button>
-    </section>
-  </main>
-  <script src="script.js"></script>
-</body>
-</html>
+
+<p class="not">Bu seçkide kısaltılmış anlatımlar yer alır. Tam metinlerin bağlantılarını her masalın sonunda bulabilirsin.</p></section>
+<section id="analiz">
+<div class="etiket">✦ &nbsp; MASAL ANALİZİ</div>
+<h2>Sekiz masal, 890 sözcük</h2>
+<p>Hangi sözcükler masallarda sık geçiyor? Hangi iki masalın sözcükleri birbirine en yakın?</p>
+<div class="secimler" id="grafikler"></div>
+<figure><a id="buyut" target="_blank" rel="noopener"><img id="grafik" alt=""></a><figcaption aria-live="polite"></figcaption></figure>
+<details><summary>Masallar nasıl incelendi?</summary>
+<p>Google Colab’da Python ve BeautifulSoup ile yalnızca masal paragraflarını aldım. Türkçe büyük harfleri küçülttüm ve kesmeyle ayrılan ekleri çıkardım. Pandas ile uzunlukları, Counter ile tekrarları hesapladım. “Bir” ve “ve” gibi yaygın sözcükleri sıklık ve benzerlik analizinde eledim. “Padişah” ve “padişahın” gibi farklı yazımları ayrı saydım.</p>
+<p>TF-IDF ile her masalda sık, diğerlerinde seyrek geçen sözcükleri belirledim. Bu ağırlıklarla kosinüs benzerliğini hesapladım. Görselleri Matplotlib, WordCloud ve Seaborn ile hazırladım. Bulgular yalnızca bu sekiz kısa anlatım için geçerli.</p></details>
+</section>
+</main>
+<dialog id="okuma" aria-labelledby="masal-baslik">
+<div class="arac"><button id="kapat">← Listeye dön</button><button id="renk-degistir" aria-pressed="false">☾ Gece modu</button></div>
+<div class="sayfa"><div id="bilgi"></div><h2 id="masal-baslik" tabindex="-1"></h2>
+<div id="masal-metin"></div>
+<aside><h3>Masal sözlüğü</h3><p>Anlamını merak ettiğin sözcüğü seç.</p>
+<div id="kelimeler" class="secimler"></div><p id="anlam" role="status"></p>
+<small>Kaynak · <a href="https://sozluk.gov.tr/" target="_blank" rel="noopener">TDK Güncel Türkçe Sözlük</a></small></aside>
+<h3>Öne çıkan sözcükler</h3><p id="anahtar"></p>
+<button id="benzer"></button><small id="eslesme"></small></div></dialog>
+<footer>Elif Ün &nbsp; · &nbsp; Bir varmış, bir yokmuş. <a href="#bas">Başa dön ↑</a></footer>
+<script src="veri.js"></script><script src="script.js"></script>
+</body></html>

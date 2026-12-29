@@ -1,3 +1,26 @@
+# Bir varmış, bir yokmuş
+Elif Ün · Türk masalları final projesi
+
+Klasörün içindeki index.html dosyasını tarayıcıda açın. Kurulum gerekmez. Masal metinleri ve grafikler çevrimdışı çalışır. Sözlük ve dış kaynaklar için internet gerekir.
+
+## Vizeden finale
+Sekiz kısaltılmış anlatım, kaynakları, arama ve gece modu korundu. Yeni kartların her biri masaldaki bir nesneyi veya karakteri simgeliyor. Rastgele seçim, okumaya nereden başlayacağını bilmeyen okurlar için eklendi. Okuma penceresinde metin uzunluğu, farklı sözcük biçimleri ve beş anahtar sözcük görülüyor. Sıradaki masal önerisi, seçili masala sözcük ağırlıkları bakımından en yakın metni açıyor.
+
+## Colab
+[Çalıştırılmış defter](Final.ipynb) Google Colab'a yüklenip sırayla çalıştırılabilir. Python kodu GitHub'daki index.html dosyasından article.kart içindeki .hikaye paragraflarını alır ve .kaynak satırlarını dışarıda bırakır. Analiz ve dört grafik Colab'da üretildi. Arayüzde grafiklere tıklayınca büyük sürümleri açılır.
+
+Sekiz masalda 890 sözcük ve 562 farklı yazım var. Eleme sonrası en sık geçen “genç” sözcüğünün 12 kullanımından 6'sı Ali Cengiz Oyunu'na ait. Kök bulma yapılmadığı için ekli biçimler ayrı sayıldı. TF-IDF ağırlıklarından hesaplanan en yüksek kosinüs benzerliği 0,147. Bu düşük değer ortak sözcükleri gösterir ve olay örgülerinin benzerliğini ölçmez.
+
+Metinler değişirse defteri tekrar çalıştırın. ZIP içindeki JSON ve PNG dosyalarını deponun ana dizinine koyun. veri.js içindeki analiz sabitini yeni JSON ile güncelleyin. Bu kopya, site yerel dosya olarak açıldığında da verileri yükler. Kart sırasını, sözlük seçimlerini ve grafik yorumlarını yeni sonuçlara göre kontrol edin.
+
+## Masal sözlüğü
+TDK Güncel Türkçe Sözlük, geleneksel anlatımlarda geçen sözcükleri aynı sayfada açıklamak için seçildi. Keloğlan ve Altın Bülbül'ü açıp Masal sözlüğü bölümünde “padişah” düğmesine basın. script.js içindeki anlamBul işlevi seçilen sözcüğü encodeURIComponent ile kodlar. fetch ile https://sozluk.gov.tr/gts?ara=padi%C5%9Fah adresine GET isteği gönderir. JSON yanıtındaki ilk maddenin ilk anlamını anlamlarListe[0].anlam alanından alır ve textContent ile gösterir. İlk anlam her bağlama uymayabilir. İstek 8 saniyeyi geçerse ya da hizmet çalışmazsa okur yeniden deneyebilir veya TDK bağlantısını açabilir.
+
+---
+
+<details>
+<summary>Vize ve harici dosyalara geçiş aşamasının arşiv notları</summary>
+
 # Bir Varmış Bir Yokmuş — Türk Masalları Derlemesi
 
 ## Öğrenci ve ders bilgileri
@@ -77,3 +100,5 @@ Masal kaynaklarının adları ve bağlantıları `index.html` içindeki ilgili m
 - [Vize sunum videosu](https://www.youtube.com/watch?v=Vbze7OP_Z9A)
 
 Video, vize aşamasındaki tek HTML dosyalı sürümün sunumudur. Bu çalışmada aynı proje harici CSS ve JS yapısına ayrılmıştır.
+
+</details>
